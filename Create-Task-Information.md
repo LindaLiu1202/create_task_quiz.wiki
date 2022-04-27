@@ -3,7 +3,7 @@ Welcome to the create_task_quiz wiki!
 [Create Task Runtime](http://studyowl.tk:8080/quiz/)
 
 ## Ideas
-Complex interactive quiz game called "Which BLACKPINK Member Are You?" that can be implemented into the Break Time portion of our website and contains multiple features which expresses creativity. There is a total of 4 questions that contains 4 different options. A numerical value (1, 2, 3 or 4) will be assigned to each of the options, and different ranges of ending point values will correspond to different BLACKPINK members.
+Interactive quiz games called "Which BLACKPINK Member Are You?" and "Which Greek Goddess Are You?" that contains multiple features such as card hover interaction in homepage, pause and play music buttons, return to main animated buttons, BLACKPINK/Greek Goddess image changing buttons, random BLACKPINK fact generator, which expresses creativity and explore personal interests. In each quiz, there is a total of 4 questions that contains 4 different options. A numerical value (1, 2, 3 or 4) will be assigned to each of the options, and different ranges of ending point values will correspond to different BLACKPINK members/Greek Goddess.
 
 Feature: card hover interaction in homepage, pause and play music buttons, return to main animated buttons, BLACKPINK/Greek Goddess image changing buttons, random BLACKPINK fact generator <br> 
 
